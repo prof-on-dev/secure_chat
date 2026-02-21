@@ -1,0 +1,2 @@
+"""Secure chat package."""
+
